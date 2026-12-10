@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:name=".FamilyPlanApp" android:label="G3 Family Plan"
+        android:supportsRtl="true" android:allowBackup="false"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+        <activity android:name=".PlanActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="pico.spatial.windowcontainer.id" android:value="Default" />
+            <meta-data android:name="pico.spatial.windowcontainer.style" android:value="1" />
+            <meta-data android:name="pico.spatial.windowcontainer.defaultsize" android:value="960x640" />
+            <meta-data android:name="pico.spatial.windowcontainer.resizetype" android:value="2" />
+            <meta-data android:name="pico.spatial.windowcontainer.worldscaletype" android:value="1" />
+            <meta-data android:name="pico.spatial.windowcontainer.materialbackground" android:value="1" />
+        </activity>
+    </application>
+</manifest>

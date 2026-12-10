@@ -2,6 +2,10 @@
 
 G3SPY is a multi-module Android project consisting of two main modules: `G3SPYParent` and `G3SPYChild`. Each module is structured as a standalone Android application with its own Gradle configuration and source code.
 
+## PICO Space Program
+
+[G3 Family Plan](pico/README.md) is a standalone Kotlin app for PICO OS 6. A family allocates an agreed screen-time budget across activities and opens a separate spatial summary window to review it together.
+
 ## Project Structure
 
 - `G3SPYParent/` - Main parent Android app module

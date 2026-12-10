@@ -1,0 +1,6 @@
+The Gradle launcher scripts and wrapper are distributed under Apache License 2.0.
+Their license is included in gradle/wrapper/LICENSE.txt.
+The spatial application setup and window metadata follow the PICO Spatial UI Sample,
+copyright 2025–2026 PICO, licensed under Apache License 2.0:
+https://github.com/Pico-Developer/PICO-Spatial-SDK-Sample-SpatialUI/tree/38b48fce94d0a8ddcedf1a98ee8aa4ef27fb4742
+This project implements its own family planning screens and local budget model.
